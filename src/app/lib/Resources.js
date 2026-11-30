@@ -229,10 +229,9 @@ export const bookmaker_links={
   "fanduel":"https://sportsbook.fanduel.com/",
   "williamhill_us":"https://www.caesars.com/sportsbook-and-casino",
   "betparx":"https://betparx.com/#home",
-  "espnbet":"https://espnbet.com/",
+  "espnbet":"https://sportsbook.thescore.bet/",
   "fliff":"https://www.getfliff.com/",
-  "hardrockbet":"https://app.hardrock.bet/",
-  "windcreek":"https://play.windcreekcasino.com/sports/",
+  "hardrockbet":"https://app.hardrock.bet/"
 }
 
 export const bookmaker_names={ 
@@ -244,10 +243,9 @@ export const bookmaker_names={
     "fanduel":"FanDuel",
     "williamhill_us":"Caesars",
     "betparx":"betPARX",
-    "espnbet":"ESPN_BET",
+    "espnbet":"theScore_Bet",
     "fliff":"Fliff",
-	"hardrockbet":"Hard_Rock",
-    "windcreek":"Wind_Creek"
+	"hardrockbet":"Hard_Rock"
 }
 
 export const usStates={
