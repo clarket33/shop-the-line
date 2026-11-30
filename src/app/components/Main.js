@@ -23,6 +23,7 @@ import {
 } from "@material-tailwind/react";
 import { Bars3Icon, XMarkIcon, ArrowRightIcon, ArrowLeftIcon, Cog6ToothIcon, ChevronUpIcon } from "@heroicons/react/24/outline";
 import { useQuery } from "@tanstack/react-query";
+import { shiftSampleDates } from "../lib/shiftSampleDates.js";
 
 import {americanfootball_nfl_team_props} from '../lib/sampledata/americanfootball_nfl_team_props.js';
 import {icehockey_nhl_team_props} from '../lib/sampledata/hockey_nhl_team_props.js';
@@ -109,7 +110,7 @@ export default function Main() {
         odds = [];
       }
       let today = new Date();
-      return odds.filter((game) => today < new Date(game.commence_time) );
+      return shiftSampleDates(odds, today).filter((game) => today < new Date(game.commence_time) );
     } else {
       let today = new Date();
       let daysInAdvance = today.getMonth()+1 === 2 && sport === 'americanfootball_nfl' ? 14 : 8;
